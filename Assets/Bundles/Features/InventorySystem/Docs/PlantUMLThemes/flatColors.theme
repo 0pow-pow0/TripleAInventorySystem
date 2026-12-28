@@ -1,0 +1,35 @@
+<style>
+
+node { 
+    LineThickness 2
+    LineColor #312C45
+    BackgroundColor #FFFFFF
+    FontColor #3a3359
+    RoundCorner 20
+    Shadowing 1 
+}
+
+rootNode {
+    BackgroundColor #FCA3A3
+    LineColor #EC94A4
+    FontColor #3a3359
+    RoundCorner 20
+    Shadowing 1
+    LineThickness 2
+
+}
+
+arrow {
+    LineThickness 5
+    LineColor #312C45
+}
+
+.dottedLine {
+    LineStyle 4
+    LineThickness 5
+    LineColor #312C45
+}
+
+
+
+</style>

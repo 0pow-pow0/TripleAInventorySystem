@@ -1,0 +1,56 @@
+@startuml InventoryDatabaseClasses
+
+!include C:\Users\Raffa\Documents\Programmerino hackerino\Videogiochi\Progetti\TripleAInventorySystem\TripleAInventorySystem\Assets\Bundles\Features\InventorySystem\Docs\PlantUMLThemes\boxStyles.theme
+
+title Inventory Database - classi principali
+
+class InventoryDatabaseData
+{
+    +Dictionary<ItemID, ItemData> data
+}
+
+note right of InventoryDatabaseData
+  Contenitore dei dati del database.
+  Permette di passare/riferire l'intero database
+  (es. al serializer) senza esporre direttamente
+  il dizionario ItemID -> ItemData.
+end note
+
+class InventoryDatabase <<ScriptableSingleton>> <<InitializeOnLoad>>
+{
+    +ItemData GetItemDataFromDB(ItemID itemID)
+    +ItemID AddItemDataToDB(ItemData dataToAdd)
+    +ItemData AddItemDataToDB(string name, string displayName, int weight, uint amount)
+    +{static} void ReconstructDB()
+    +void ImportDataFromJSON()
+    +{static} void ExportDataToJSON()
+    +{static} void EraseDB()
+}
+
+note right of InventoryDatabase
+  Singleton (Editor) che conserva ogni ScriptableObject
+  derivato da ItemData, rendendolo sempre accessibile.
+  Poiché Unity non serializza i dizionari, persiste i dati
+  in due liste parallele (itemID / itemData) e ricostruisce
+  il dizionario a ogni domain reload (ReconstructDB).
+  Espone anche funzioni di import/export verso JSON.
+end note
+
+class InventoryJSONSerializer <<static>> <<InitializeOnLoad>>
+{
+    +{static} void ExportDBToJSON(InventoryDatabaseData db)
+    +{static} InventoryDatabaseData ImportDBFromJSON()
+}
+
+note right of InventoryJSONSerializer
+  Classe statica di utilità che converte
+  InventoryDatabaseData in JSON (System.Text.Json)
+  e lo scrive su file; l'import da JSON
+  è ancora da implementare.
+end note
+
+InventoryDatabase *-- "1" InventoryDatabaseData : database
+InventoryDatabase ..> InventoryJSONSerializer : usa per export/import
+InventoryJSONSerializer ..> InventoryDatabaseData : serializza / crea
+
+@enduml

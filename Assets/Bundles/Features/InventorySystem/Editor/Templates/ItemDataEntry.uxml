@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Bundles/Features/InventorySystem/Editor/Templates/ItemDataEntry.uss?fileID=7433441132597879392&amp;guid=5a9a6dbf6f89993479391cce2367af52&amp;type=3#ItemDataEntry"/>
+    <ui:Box name="item-data-entry" >
+        <ui:Image name="item-data-image" source="PlaceholderImage.png" style="max-width: 200px; max-height: 200px; min-width: 0; min-height: 0; margin-right: 0; padding-right: 10px; padding-bottom: 0; aspect-ratio: 1; width: 128px;"/>
+        <ui:Label name="item-data-name" text="PlaceholderText" enabled="true" language-direction="Inherit" style="width: 146px; max-width: 120px; max-height: 150px; white-space: nowrap;"/>
+    </ui:Box>
+</ui:UXML>

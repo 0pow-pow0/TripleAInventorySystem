@@ -1,0 +1,15 @@
+@startmindmap InventoryDatabasePipeline
+
+
+top to bottom direction
+* Inventory
+**: <b>OnAwake check</b>
+----
+Happens when unity boots up, the database checks if any new file was added,
+while unity was closed
+;
+***: <b>OnPostprocessAllAssets</b>
+----
+Everytime a new asset gets added it is processed by the database;
+
+@endmindmap

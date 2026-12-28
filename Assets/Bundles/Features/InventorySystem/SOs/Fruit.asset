@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9f93730c7388b743b8be007120833dc, type: 3}
+  m_Name: Fruit
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  <ID>k__BackingField: d
+  <name>k__BackingField: Orange
+  <displayName>k__BackingField: Orange
+  <tooltipHoverDropped>k__BackingField: A fucking orange
+  InWorldPrefab: {fileID: 0}
+  weight: 0
+  <PopupImg>k__BackingField: {fileID: 21300000, guid: 8a508e09e5530b24f98a007fff333219, type: 3}
+  <AllSizeViewImg>k__BackingField: {fileID: 21300000, guid: 8a508e09e5530b24f98a007fff333219, type: 3}

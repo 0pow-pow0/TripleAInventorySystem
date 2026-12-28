@@ -1,0 +1,99 @@
+@@startmindmap asd
+
+!include C:\Users\Raffa\Documents\Programmerino hackerino\Videogiochi\Progetti\TripleAInventorySystem\TripleAInventorySystem\Assets\Bundles\Features\InventorySystem\Docs\PlantUMLThemes\boxStyles.theme
+
+
+
+legend
+Rosso: Must-have
+Giallo: Situational
+Ciano: Example
+Violet: Template, refers to a bigger node
+Pink: To test, I am not sure if this is a valid option
+
+endlegend
+
+left to right direction
+* Root <<boxRed>>
+** Unbundled <<boxRed>>
+
+
+** Bundles <<boxRed>>
+*** Features <<boxRed>>
+**** InventorySystem <<boxCyan>>
+***** Scripts <<boxRed>>
+***** UI <<boxPink>>
+****** Scripts <<boxRed>>
+***** InventorySystem.scene <<boxRed>>
+*** Entities <<boxRed>>
+
+**** SuperMario <<boxCyan>>
+
+***** Models <<boxRed>>
+****** Variant1 <<boxCyan>>
+******* Model <<boxRed>>
+******** FBX <<boxCyan>>
+******* Texture <<boxRed>>
+******** Texture.png <<boxCyan>>
+******* Materials <<boxRed>> 
+****** Variant2 <<boxCyan>>
+******* SameAsVariant1 <<boxViolet>>
+
+***** Scripts <<boxRed>>
+***** Animations <<boxRed>>
+
+
+'///
+*** UI <<boxRed>>
+
+**** InventorySystem <<boxCyan>>
+***** Screens <<boxRed>>
+****** InventoryPopup <<boxCyan>>
+******* Sprites <<boxRed>>
+******* Animations <<boxRed>>
+
+****** InventoryPauseMenu <<boxCyan>>
+******* Same as InventoryPopup <<boxViolet>>
+****** InventoryScreen <<boxCyan>>
+******* Same as InventoryPopup <<boxViolet>>
+****** InventoryEquipment <<boxCyan>>
+******* Same as InventoryPopup <<boxViolet>>
+
+***** GeneralSprites <<boxRed>>
+***** GeneralAnimations <<boxRed>>
+***** GeneralScripts <<boxRed>>
+
+'///
+*** Maps <<boxRed>>
+**** City <<boxCyan>>
+*****:Props
+----
+Map-specific props; <<boxRed>>
+
+****** Barrel <<boxRed>>
+******* Models <<boxRed>>
+******** SexyBarrel <<boxCyan>>
+********* Same as Supermario Variant1 <<boxViolet>>
+
+******** AutisticBarrel <<boxCyan>>
+********* Same as SexyBarrel <<boxViolet>>
+
+
+
+***** Animations <<boxRed>> 
+
+***** City.scene <<boxRed>>
+***** City.prefab <<boxRed>>
+'///
+***:GeneralProps
+----
+They are contained by multiple maps; <<boxRed>>
+
+**** Fance <<boxRed>>
+***** Models <<boxRed>>
+
+****** SexyFence <<boxCyan>>
+******* Same as supermario variant1 <<boxViolet>>
+
+
+@@endmindmap

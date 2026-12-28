@@ -1,0 +1,14 @@
+.item-data-entry
+{
+    flex-direction: row;
+}
+
+.item-data-text
+{
+
+}
+
+.item-data-image
+{
+
+}

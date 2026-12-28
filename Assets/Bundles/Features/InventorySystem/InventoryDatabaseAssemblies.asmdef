@@ -1,0 +1,20 @@
+{
+    "name": "InventoryDatabaseAssemblies",
+    "rootNamespace": "Powpow.InventoryDatabase",
+    "references": [
+        "GUID:febaf25a60dafbd44941357b21678606"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "UNITY_EDITOR"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

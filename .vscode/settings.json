@@ -61,6 +61,7 @@
         "*.meta": "yaml",
         "*.prefab": "yaml",
         "*.unity": "yaml",
+        "*.uss": "css",
     },
     "explorer.fileNesting.enabled": true,
     "explorer.fileNesting.patterns": {

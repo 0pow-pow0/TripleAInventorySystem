@@ -1,0 +1,56 @@
+@@startuml InventoryDatabase
+
+!include C:\Users\Raffa\Documents\Programmerino hackerino\Videogiochi\Progetti\TripleAInventorySystem\TripleAInventorySystem\Assets\Bundles\Features\InventorySystem\Docs\PlantUMLThemes\boxStyles.theme
+
+enum ErrorSeverity
+{
+    Order, // Low severity, involves syntax errors and typing mistakes
+    Warning, // Uncompiled fields
+    Error, // Invalid Values
+    Critical, // Problems with underlying structure of the database
+}
+
+class IVError
+{
+    +enum ErrorSeverity
+    +string errorText
+
+    +IVError(severity, text)
+}
+
+interface IIVRule
+{
+    +virtual void ProcessRule()
+}
+
+NoDoubleNames --> IIVRule
+
+class NoDoubleNames
+{
+
+}
+
+NoDoubleIDs --> IIVRule
+class NoDoubleIDs
+{
+
+}
+
+
+
+class InventoryValidator
+{
+    // Checks InventoryDatabase health and validation.
+}
+
+class InventoryDatabase
+{
+    dictionary<string, ItemData> database;
+}
+
+class InventoryDatabaseData
+{
+    
+}
+
+@@enduml

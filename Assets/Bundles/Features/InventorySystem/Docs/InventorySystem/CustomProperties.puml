@@ -1,0 +1,16 @@
+@@startuml CustomProperty
+
+class PropertyValue
+{
+
+}
+
+"PropertyValue <T>" --> PropertyValue
+class "PropertyValue <T>"
+{
+
+}
+
+
+
+@@enduml

@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: ddad8916223a0824e98a01642c690f00
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - m_VisualTreeAsset: {fileID: 9197481963319205126, guid: c3970dd1a6a9c75499d6bf76c792eed2, type: 3}
+  - m_StyleSheet: {fileID: 7433441132597879392, guid: 39d28d984ecf8f34798c3f369893546d, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

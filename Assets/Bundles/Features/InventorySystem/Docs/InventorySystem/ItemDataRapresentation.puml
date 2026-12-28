@@ -1,0 +1,14 @@
+@@startuml Qui rappresento il risultato finale visto nella UI delle proprieta' di un oggetto
+
+title Qui rappresento il risultato finale visto nella UI delle proprieta' di un oggetto
+
+
+class ItemData
+{
+--Properties--
+
+--Traits--
+
+}
+
+@@enduml

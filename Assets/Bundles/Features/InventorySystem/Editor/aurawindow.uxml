@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="ItemDataEntry" src="project://database/Assets/Bundles/Features/InventorySystem/Editor/Templates/ItemDataEntry.uxml?fileID=9197481963319205126&amp;guid=f2d54c10a03b5cc4cbacc967ee7d23c0&amp;type=3#ItemDataEntry"/>
+    <Style src="project://database/Assets/Bundles/Features/InventorySystem/Editor/aurawindow.uss?fileID=7433441132597879392&amp;guid=39d28d984ecf8f34798c3f369893546d&amp;type=3#aurawindow"/>
+    <ui:Label text="Hello World! From UXML"/>
+    <ui:Label text="Hello World! With Style" class="custom-label"/>
+    <ui:VisualElement name="ItemDataEntries">
+        <ui:Instance template="ItemDataEntry" name="Entry 1" style="flex-direction: row; flex-basis: 40%; align-items: auto; align-self: auto; align-content: auto;"/>
+    </ui:VisualElement>
+</ui:UXML>

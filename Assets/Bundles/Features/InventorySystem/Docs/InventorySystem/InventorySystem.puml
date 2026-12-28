@@ -1,0 +1,136 @@
+@@startuml InventorySystem
+
+
+class ItemData
+{
+    -string ID;
+    +string displayName;
+    +string tooltipDropped;
+
+    // Properties
+    /'+int amount;'/ 
+   /' +int slotPosition;'/
+    +float weight; 
+    // Necessary to create a runtime entity of the specified ItemData
+    +GameObject prefab;
+    // This object will inherit traits; 
+    +ItemData parent;
+
+    readonly Image PopupImg;
+    readonly Image AllSizeViewImg;
+
+    ItemData() // Randomizza l'ID e controlla se ce ne sono di uguali, poi verra' anche fatto dal Validator.
+
+    // Custom Properties
+    // Proprietà uniche dell'oggetto, distaccate dal parent
+
+    ItemProperties[] properties;
+
+    + public <template T> T GetTrait() // Ottieni specifico trait
+
+    // Custom Behaviours generic for every item
+    public void InstantiateInRealWorld() // Instantiates the prefab.
+    +abstract void Construct()
+
+    // \-\-Custom item behaviours
+    // Maybe i should make it a command based on the command pattern
+    +abstract void OnPickup()
+}
+
+
+GenericItem --> ItemData
+class GenericItem
+{
+
+}
+
+/' Non voglio creare altre strutture, ogni cosa dev'essere componibile dal designer, persino il behaviour attraverso le Instructions
+SwordData --> ItemData
+class SwordData
+{
+    // Il prefab della spada conterrà poi SwordBehaviour, il quale implementa la logica della spada, la quale non ha a che vedere con i dati della spada
+    +int damage = 10;
+    +float recoveryAfterHit = 0.3f;
+    +float timeToCompleteAttack = 0.2f;
+    +float timeToChargeAttack = 1.4f;
+    +float timeToCompleteChargedAttack = 0.45f;
+
+    
+
+    void OnAttackStart()
+    void OnHit()
+    void OnAttackEnd() 
+}'/
+
+class ApplePrefab <<Prefab>>
+{
+
+} 
+
+
+ApplePrefab --o AppleItemDataSO
+/'Represent a Scriptable Object lol'/
+class AppleItemDataSO <<ScriptableObject>>
+{
+    
+}
+
+class ItemTrait
+{
+    -- Explanation --
+    Traits are just categorized containers of properties
+    string traitName;    
+
+    ItemTrait(string newName)
+
+}
+
+TraitDamageable --> ItemTrait
+class TraitDamageable
+{
+
+}
+
+
+class InventoryValidator
+{
+    // Checks InventoryDatabase health and validation.
+}
+
+class InventoryDatabase
+{
+    dictionary<string, ItemData> database;
+}
+
+
+
+
+
+class Instruction <<Command Pattern>>
+{
+    string instructionName;
+    Instruction() // Must implement instructionName
+    +abstract void Execute()
+}
+
+HealEntityInstruction --> Instruction
+class HealEntityInstruction
+{
+    // Come accedo al chiamante, real-time? 
+    +GameObject EntityToHeal; 
+}
+
+/'
+ItemUIRepresentation --> MonoBehaviour
+class ItemUIRepresentation
+{
+    ItemData originalData;
+
+    // Usata per istanziare gli oggetti nella UI dall'inventory system
+    +void OnStartDrag
+    +void OnDrop
+    
+}
+'/
+
+@@enduml
